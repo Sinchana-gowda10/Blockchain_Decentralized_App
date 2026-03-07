@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<title>Restaurant Ingredient Tracker</title>
+
+<link rel="stylesheet" href="style.css">
+
+<script src="https://cdn.jsdelivr.net/npm/web3@1.7.0/dist/web3.min.js"></script>
+
+<style>
+
+body{
+font-family: Arial;
+text-align:center;
+}
+
+input{
+padding:8px;
+margin:5px;
+}
+
+button{
+padding:8px 15px;
+background:green;
+color:white;
+border:none;
+cursor:pointer;
+}
+
+table{
+margin:auto;
+margin-top:20px;
+border-collapse: collapse;
+}
+
+th,td{
+padding:10px;
+border:1px solid black;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<h1>Restaurant Ingredient Tracker</h1>
+
+<h2>Add Supplier</h2>
+
+<input id="name" placeholder="Supplier Name">
+<input id="location" placeholder="Location">
+
+<button onclick="addSupplier()">Add Supplier</button>
+
+
+<h2>Add Ingredient Purchase</h2>
+
+<input id="ingredient" placeholder="Ingredient">
+<input id="quantity" placeholder="Quantity">
+<input id="supplierId" placeholder="Supplier ID">
+
+<button onclick="addPurchase()">Add Purchase</button>
+
+
+<h2>Suppliers Stored in Blockchain</h2>
+
+<table>
+
+<tr>
+<th>ID</th>
+<th>Name</th>
+<th>Location</th>
+</tr>
+
+<tbody id="supplierTable">
+
+</tbody>
+
+</table>
+
+
+<h2>Purchases Stored in Blockchain</h2>
+
+<table>
+
+<tr>
+<th>ID</th>
+<th>Ingredient</th>
+<th>Quantity</th>
+<th>Supplier ID</th>
+</tr>
+
+<tbody id="purchaseTable">
+
+</tbody>
+
+</table>
+
+
+<script src="app.js"></script>
+
+</body>
+
+</html>

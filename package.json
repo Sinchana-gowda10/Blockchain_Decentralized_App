@@ -1,0 +1,12 @@
+{
+  "name": "restaurant-ingredient-dapp",
+  "version": "1.0.0",
+  "description": "Restaurant Ingredient Tracker DApp",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"No tests specified\""
+  },
+  "dependencies": {
+    "web3": "^1.10.0"
+  }
+}
